@@ -68,20 +68,6 @@
     ]
   },
   {
-    "title": "NucleoNet And DropNet: Generalist Deep Learning Models For Instance Segmentation Of Nuclei And Lipid Droplets From Electron Microscopy Images",
-    "authors": "Abhishek Bhardwaj, Chris W. Dell, Melissa R. Mikolaj, Helen Spiers, Adam Harned, Balamurugan Kuppusamy, Peng Liu, Donglai Wei , Esta Sterneck, Kedar Narayan",
-    "venue": "bioRxiv 2026",
-    "year": 2026,
-    "type": "Data",
-    "image": "/publication-images/todo.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://www.biorxiv.org/content/10.64898/2026.04.02.713930v1.full.pdf"
-      }
-    ]
-  },
-  {
     "title": "VesiclePy: A Machine Learning Vesicle Analysis Toolbox For Volume Electron Microscopy",
     "authors": "Jason Adhinarta, Yutian Fan, Adam Gohain, Michael Lin, Paige Nurkin, Richard Ren, Micaela Roth, Shulin Zhang, Ayal Yakobe, Rafael Yuste, Donglai Wei",
     "venue": "PLOS Computational Biology 2026",
@@ -172,28 +158,6 @@
     ]
   },
   {
-    "title": "Deep Rib Fracture Instance Segmentation And Classification From CT On The RibFrac Challenge",
-    "authors": "Jiancheng Yang, Rui Shi, Liang Jin, Xiaoyang Huang, Kaiming Kuang, Donglai Wei , Shixuan Gu, Jianying Liu, Pengfei Liu, Zhizhong Chai, Yongjie Xiao, Hao Chen, Liming Xu, Bang Du, Xiangyi Yan, Hao Tang, Adam Alessio, Gregory Holste, Jiapeng Zhang, Xiaoming Wang, Jianye He, Lixuan Che, Hanspeter Pfister, Ming Li, Bingbing Ni",
-    "venue": "TMI 2025",
-    "year": 2025,
-    "type": "Data",
-    "image": "/publication-images/2020_miccaic_ribfrac.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://ieeexplore.ieee.org/document/10980374/"
-      },
-      {
-        "label": "Website (code/data)",
-        "url": "https://github.com/M3DV/RibSeg"
-      },
-      {
-        "label": "Challenge",
-        "url": "https://ribfrac.grand-challenge.org/"
-      }
-    ]
-  },
-  {
     "title": "TriSAM: Tri-Plane SAM For Zero-Shot Cortical Blood Vessel Segmentation In VEM Images",
     "authors": "Jia Wan, Wanhua Li, Jason Ken Adhinarta, Atmadeep Banerjee, Evelina Sjostedt, Jingpeng Wu, Jeff Lichtman, Hanspeter Pfister, Donglai Wei",
     "venue": "JBHI 2025",
@@ -220,24 +184,6 @@
     ]
   },
   {
-    "title": "Efficient Anatomical Labeling Of Pulmonary Tree Structures Via Deep Point-Graph Representation-Based Implicit Fields",
-    "authors": "Kangxian Xie, Jiancheng Yang, Donglai Wei , Ziqiao Weng, Pascal Fua",
-    "venue": "MedIA 2025",
-    "year": 2025,
-    "type": "Data",
-    "image": "/publication-images/2024_media_lung.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1361841524002925?via%3DDihub"
-      },
-      {
-        "label": "Website (code/data)",
-        "url": "https://github.com/M3DV/pulmonary-tree-labeling"
-      }
-    ]
-  },
-  {
     "title": "SynAnno: Interactive Guided Proofreading Of Synaptic Annotations",
     "authors": "Leander Lauenburg, Jakob Troidl, Adam Gohain, Zudi Lin, Hanspeter Pfister, Donglai Wei",
     "venue": "VIS 2025",
@@ -252,52 +198,6 @@
       {
         "label": "Code",
         "url": "https://github.com/PytorchConnectomics/SynAnno"
-      }
-    ]
-  },
-  {
-    "title": "BiaPy: Accessible Deep Learning On Bioimages",
-    "authors": "Daniel Franco-Barranco, Jesuś Andrés-San Román, Ivan Hidalgo-Cenalmor, Lenka Backová, Aitor González-Marfil, Clément Caporal, Anatole Chessel, Pedro Gómez-Gálvez, Luis M. Escudero, Donglai Wei , Arrate Muñoz-Barrutia, Ignacio Arganda-Carreras",
-    "venue": "Nature Methods 2025",
-    "year": 2025,
-    "type": "AI",
-    "image": "/publication-images/2025_natm_biapy.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://www.nature.com/articles/s41592-025-02699-y"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://biapyx.github.io/"
-      }
-    ]
-  },
-  {
-    "title": "Deep Learning For Clinical Ultrasound Imaging: From Supervised Approaches To Foundation Models",
-    "authors": "Keshi He, Donglai Wei , Bryan Ranger",
-    "venue": "JBHI Survey 2025",
-    "year": 2025,
-    "type": "AI",
-    "image": "/publication-images/2025_jbhi_us.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://ieeexplore.ieee.org/document/11269796"
-      }
-    ]
-  },
-  {
-    "title": "Enhancing Newborn Health Assessment: Ultrasound-Based Body Composition Prediction Using Deep Learning",
-    "authors": "Keshi He, Julia Hohenberg, Yi Li, Audrey Xiao, Hayoung Cho, Emily Nagel, Sara Ramel, Katherine Bell, Donglai Wei , Jinhee Park, Bryan Ranger",
-    "venue": "Ultrasound in Medicine & Biology 2025",
-    "year": 2025,
-    "type": "AI",
-    "image": "/publication-images/2025_us_pred.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://www.sciencedirect.com/science/article/pii/S0301562925003813?via%3Dihub"
       }
     ]
   },
@@ -390,106 +290,6 @@
     ]
   },
   {
-    "title": "R 2 -Tuning: Efficient Image-To-Video Transfer Learning For Video Temporal Grounding",
-    "authors": "Ye Liu, Jixuan He, Wanhua Li, Junsik Kim, Donglai Wei , Hanspeter Pfister, Chang Wen Chen",
-    "venue": "ECCV 2024",
-    "year": 2024,
-    "type": "Discovery",
-    "image": "/publication-images/2024_eccv_r2.jpg",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05800.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://github.com/yeliudev/R2-Tuning"
-      }
-    ]
-  },
-  {
-    "title": "SocialGPT: Prompting LLMs For Social Relation Reasoning Via Greedy Segment Optimization",
-    "authors": "Wanhua Li*, Zibin Meng*, Jiawei Zhou, Donglai Wei , Chuang Gan, Hanspeter Pfister",
-    "venue": "NeurIPS 2024",
-    "year": 2024,
-    "type": "Discovery",
-    "image": "/publication-images/2024_nips_socialGPT.jpg",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/047682108c3b053c61ad2da5a6057b4e-Paper-Conference.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://github.com/Mengzibin/SocialGPT"
-      }
-    ]
-  },
-  {
-    "title": "Learning Causal Domain-Invariant Temporal Dynamics For Few-Shot Action Recognition",
-    "authors": "Yuke Li*, Guangyi* Chen, Ben Abramowitz, Stefano Anzellotti, Donglai Wei",
-    "venue": "ICML 2024",
-    "year": 2024,
-    "type": "Discovery",
-    "image": "/publication-images/2024_icml_cdtd.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://proceedings.mlr.press/v235/li24h.html"
-      }
-    ]
-  },
-  {
-    "title": "LLCP: Learning Latent Causal Processes For Reasoning-Based Video Question Answer",
-    "authors": "Guangyi Chen*, Yuke Li*, Xiao Liu, Zijian Li, Eman Al Suradi, Donglai Wei , Kun Zhang",
-    "venue": "ICLR 2024",
-    "year": 2024,
-    "type": "Discovery",
-    "image": "/publication-images/2024_iclr_llcp.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://openreview.net/pdf?id=Cu5wJa5LGO"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://github.com/CHENGY12/LLCP"
-      }
-    ]
-  },
-  {
-    "title": "VizAbility: Enhancing Chart Accessibility With LLM-Based Conversational Interaction",
-    "authors": "Joshua Gorniak, Yoon Kim, Donglai Wei , Nam Wook Kim",
-    "venue": "UIST 2024",
-    "year": 2024,
-    "type": "AI",
-    "image": "/publication-images/2023_uista_vizability.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2024_uist_vizability.pdf"
-      }
-    ]
-  },
-  {
-    "title": "S 3 -TTA: Scale-Style Selection For Test-Time Augmentation In Biomedical Image Segmentation",
-    "authors": "Kangxian Xie, Siyu Huang, Sebastian Andres Cajas Ordonez, Hanspeter Pfister, Donglai Wei",
-    "venue": "ISBI 2024",
-    "year": 2024,
-    "type": "AI",
-    "image": "/publication-images/2024_isbi_s3.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2024_isbi_s3.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://github.com/kangxian97/S3-TTA"
-      }
-    ]
-  },
-  {
     "title": "WASPSYN: A Challenge For Domain Adaptive Synapse Detection In Microwasp Brain Connectomes",
     "authors": "Yicong Li, Wanhua Li, Qi Chen, Wei Huang, Yuda Zou, Xin Xiao, Kazunori Shinomiya, Pat Gunn, Nishika Gupta, Alexey Polilov, Yongchao Xu, Yueyi Zhang, Zhiwei Xiong, Hanspeter Pfister, Donglai Wei , Jingpeng Wu",
     "venue": "TMI 2024",
@@ -508,24 +308,6 @@
     ]
   },
   {
-    "title": "RibSeg V2: A Large-Scale Benchmark For Rib Labeling And Anatomical Centerline Extraction",
-    "authors": "Liang Jin, Shixuan Gu, Donglai Wei , Jason Adhinarta, Kaiming Kuang, Yongjie Zhang, Hanspeter Pfister, Bingbing Ni, Jiancheng Yang, Ming Li",
-    "venue": "TMI 2024",
-    "year": 2024,
-    "type": "Data",
-    "image": "/publication-images/2023_tmi_ribsegv2.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://arxiv.org/pdf/2210.09309"
-      },
-      {
-        "label": "Website (code/data)",
-        "url": "https://github.com/M3DV/RibSeg"
-      }
-    ]
-  },
-  {
     "title": "Two-Stage Error Detection To Improve Electron Microscopy Image Mosaicking",
     "authors": "Hongyu Ge, Jiahao Shi, Shuohong Wang, Donglai Wei , Jiancheng Yang, Ao Cheng, Richard Schalek, Jun Guo, Jeff Lichtman, Lirong Wang, Ruobing Zhang",
     "venue": "Computers in Biology and Medicine 2024",
@@ -536,80 +318,6 @@
       {
         "label": "Paper",
         "url": "https://donglaiw.github.io/paper/2024_cbm_mosaicking.pdf"
-      }
-    ]
-  },
-  {
-    "title": "BlastAssist: A Deep Learning Pipeline To Measure Interpretable Features Of Human Embryos",
-    "authors": "Helen Yang, Brian Leahy, Won-Dong Jang, Donglai Wei , Yael Kalma, Roni Rahav, Ariella Carmon, Rotem Kopel, Foad Azem, Marta Venturas, Colm Kelleher, Liz Cam, Hanspeter Pfister, Daniel Needleman, Dalit Ben-Yosef",
-    "venue": "Human Reproduction 2024",
-    "year": 2024,
-    "type": "AI",
-    "image": "/publication-images/2024_hr_blastassist.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2024_hr_blastassist.pdf"
-      }
-    ]
-  },
-  {
-    "title": "Ultrasound For Assessing Paediatric Body Composition And Nutritional Status: Scoping Review And Future Directions",
-    "authors": "Bryan Ranger, Allison Lombardi, Susie Kwon, Mary Loeb, Hayoung Cho, Keshi He, Donglai Wei , Jinhee Park",
-    "venue": "Acta Paediatrica 2024",
-    "year": 2024,
-    "type": "AI",
-    "image": "/publication-images/2024_acta_ultrasound.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://onlinelibrary.wiley.com/doi/10.1111/apa.17423"
-      }
-    ]
-  },
-  {
-    "title": "Real-Time Point Of Interest Segmentation For Electron Microscopy Images Via Machine Learning",
-    "authors": "Michael Lin, Yousra Nahas, Prokhorenko Sergei, Sujit Das, Ruijuan Xu, Harold Hwang, Ramamoorthy Ramesh, Laurent Bellaiche, David Muller, Yu-Tsun Shao, Donglai Wei",
-    "venue": "Microscopy and Microanalysis 2024",
-    "year": 2024,
-    "type": "AI",
-    "image": "/publication-images/2024_mm.jpeg",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://academic.oup.com/mam/article/30/Supplement_1/ozae044.215/7719818"
-      }
-    ]
-  },
-  {
-    "title": "Learning Gaze-Aware Compositional GAN From Limited Annotations",
-    "authors": "Nerea Aranjuelo Ansa, Siyu Huang, Ignacio Arganda-Carreras, Luis Unzueta Irurtia, Oihana Otaegui Madurga, Hanspeter Pfister, Donglai Wei",
-    "venue": "ETRA 2024",
-    "year": 2024,
-    "type": "AI",
-    "image": "/publication-images/2024_etra_gcgan.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2024_ETRA_GCGAN.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://github.com/naranjuelo/GC-GAN"
-      }
-    ]
-  },
-  {
-    "title": "Learning Socio-Temporal Graphs For Multi-Agent Trajectory Prediction",
-    "authors": "Yuke Li, Lixiong Chen, Guangyi Chen, Ching-Yao Chan, Kun Zhang, Stefano Anzellotti, Donglai Wei",
-    "venue": "HCMA 2024",
-    "year": 2024,
-    "type": "AI",
-    "image": "/publication-images/2024_hcma_stg.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://arxiv.org/html/2312.14373v1"
       }
     ]
   },
@@ -668,24 +376,6 @@
     ]
   },
   {
-    "title": "CLIPTrans: Transferring Visual Knowledge With Pre-Trained Models For Multimodal Machine Translation",
-    "authors": "Devaansh Gupta, Siddhant Kharbanda, Jiawei Zhou, Wanhua Li, Hanspeter Pfister, Donglai Wei",
-    "venue": "ICCV 2023",
-    "year": 2023,
-    "type": "AI",
-    "image": "/publication-images/2023_iccv_cliptrans.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2023_iccv_cliptrans.pdf"
-      },
-      {
-        "label": "Website",
-        "url": "https://devaansh100.github.io/projects/cliptrans/"
-      }
-    ]
-  },
-  {
     "title": "Vimo: Visual Analysis Of Neuronal Connectivity Motifs",
     "authors": "Jakob Troidl, Simon Warchol, Jinhan Choi, Jordan Matelsky, Nagaraju Dhanyasi, Xueying Wang, Brock Wester, Donglai Wei , Jeff Lichtman, Hanspeter Pfister, Johanna Beyer",
     "venue": "VIS 2023 (TVCG 2024)",
@@ -696,74 +386,6 @@
       {
         "label": "Paper",
         "url": "https://donglaiw.github.io/paper/2023_vis_vimo.pdf"
-      }
-    ]
-  },
-  {
-    "title": "VizAbility: Multimodal Accessible Data Visualization With Keyboard Navigation And Conversational Interaction",
-    "authors": "Joshua Gorniak, Jake Ottiger, Donglai Wei , Nam Wook Kim",
-    "venue": "UIST 2023 Adjunct",
-    "year": 2023,
-    "type": "AI",
-    "image": "/publication-images/2023_uista_vizability.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2023_uista_vizability.pdf"
-      },
-      {
-        "label": "Poster",
-        "url": "https://docs.google.com/presentation/d/14DGbmIja0VXt8bc3NRlai4MGkveMAvZ_haN43zLhfrc/edit#slide=id.g25a68ded539_0_0"
-      }
-    ]
-  },
-  {
-    "title": "Domain-Scalable Unpaired Image Translation Via Latent Space Anchoring",
-    "authors": "Siyu Huang, Jie An, Donglai Wei , Zudi Lin, Jiebo Luo, Hanspeter Pfister",
-    "venue": "TPAMI 2023",
-    "year": 2023,
-    "type": "AI",
-    "image": "/publication-images/2023_tpami_anchor.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2023_tpami_anchor.pdf"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/siyuhuang/Latent-Space-Anchoring"
-      }
-    ]
-  },
-  {
-    "title": "QuantArt: Quantizing Image Style Transfer Towards High Visual Fidelity",
-    "authors": "Siyu Huang, Jie An, Donglai Wei , Jiebo Luo, Hanspeter Pfister",
-    "venue": "CVPR 2023",
-    "year": 2023,
-    "type": "AI",
-    "image": "/publication-images/2023_cvpr_quantart.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2023_cvpr_quantart.pdf"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/siyuhuang/QuantArt"
-      }
-    ]
-  },
-  {
-    "title": "Why Is The Winner The Best?",
-    "authors": "Matthias Eisenmann, ..., Donglai Wei , ..., Lena Maier-hein",
-    "venue": "CVPR 2023",
-    "year": 2023,
-    "type": "Data",
-    "image": "/publication-images/2023_cvpr_winner.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2023_cvpr_winner.pdf"
       }
     ]
   },
@@ -786,24 +408,6 @@
     ]
   },
   {
-    "title": "Structure-Preserving Instance Segmentation Via Skeleton-Aware Distance Transform",
-    "authors": "Zudi Lin, Donglai Wei , Aarush Gupta, Xingyu Liu, Deqing Sun, Hanspeter Pfister",
-    "venue": "MICCAI 2023 [Oral]",
-    "year": 2023,
-    "type": "AI",
-    "image": "/publication-images/2023_miccai_sdt.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2023_miccai_sdt.pdf"
-      },
-      {
-        "label": "Code",
-        "url": "https://donglaiw.github.io/paper/sdt.py"
-      }
-    ]
-  },
-  {
     "title": "High-Throughput Microscopy Image Deblurring With Graph Reasoning Attention Network",
     "authors": "Yulun Zhang, Donglai Wei , Richard Schalek, Yuelong Wu, Stephen Turney, Jeff Lichtman, Hanspeter Pfister, Yun Fu",
     "venue": "ISBI 2023",
@@ -814,34 +418,6 @@
       {
         "label": "Paper",
         "url": "https://donglaiw.github.io/paper/2023_isbi_gran.pdf"
-      }
-    ]
-  },
-  {
-    "title": "Learning Vector Quantized Shape Code For Amodal Blastomere Instance Segmentation",
-    "authors": "Won-Dong Jang, Donglai Wei , Xingxuan Zhang, Brian Leahy, Helen Yang, James Tompkin, Dalit Ben-Yosef, Daniel Needleman, Hanspeter Pfister",
-    "venue": "ISBI 2023",
-    "year": 2023,
-    "type": "AI",
-    "image": "/publication-images/2023_isbi_vqseg.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2023_isbi_vqseg.pdf"
-      }
-    ]
-  },
-  {
-    "title": "Multi-Task Curriculum Learning For Partially Labeled Data",
-    "authors": "Won-Dong Jang, Stanislav Lukyanenko, Donglai Wei , Jiancheng Yang, Brian Leahy, Helen Yang, Dalit Ben-Yosef, Daniel Needleman, Hanspeter Pfister",
-    "venue": "ISBI 2023 [Oral]",
-    "year": 2023,
-    "type": "AI",
-    "image": "/publication-images/2023_isbi_curriculum.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2023_isbi_curriculum.pdf"
       }
     ]
   },
@@ -882,42 +458,6 @@
     ]
   },
   {
-    "title": "YouMVOS: An Actor-Centric Multi-Shot Video Object Segmentation Dataset",
-    "authors": "Donglai Wei , Siddhant Kharbanda, Sarthak Arora, Roshan Roy, Nishant Jain, Akash Palrecha, Tanav Shah, Shray Mathur, Ritik Mathur, Abhijay Kemka, Anirudh Chakravarthy, Zudi Lin, Won-Dong Jang, Yansong Tang, Song Bai, James Tompkin, Philip H.S. Torr, Hanspeter Pfister",
-    "venue": "CVPR 2022",
-    "year": 2022,
-    "type": "Data",
-    "image": "/publication-images/2022_cvpr_youmvos.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2022_cvpr_youmvos.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://donglaiw.github.io/proj/youMVOS"
-      }
-    ]
-  },
-  {
-    "title": "Texture-Based Error Analysis For Image Super-Resolution",
-    "authors": "Salma Abdel Magid, Zudi Lin, Donglai Wei , Yulun Zhang, Jinjin Gu, Hanspeter Pfister",
-    "venue": "CVPR 2022",
-    "year": 2022,
-    "type": "AI",
-    "image": "/publication-images/2022_cvpr_sr_error.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2022_cvpr_sr_error.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://donglaiw.github.io/"
-      }
-    ]
-  },
-  {
     "title": "Scalable Biologically-Aware Skeleton Generation For Connectomic Volumes",
     "authors": "Brian Matejek, Tim Franzmeyer, Donglai Wei , Xueying Wang, Jinglin Zhao, Kálmán Palágyi, Jeff W. Lichtman, Hanspeter Pfister",
     "venue": "TMI 2022",
@@ -932,20 +472,6 @@
       {
         "label": "Website (code/data)",
         "url": "https://rhoana.github.io/blockbased_synapseaware/"
-      }
-    ]
-  },
-  {
-    "title": "UnMICST: Deep Learning With Real Augmentation For Robust Segmentation Of Highly Multiplexed Images Of Human Tissues",
-    "authors": "Clarence Yapp, Edward Novikov, Won-Dong Jang, Yu-An Chen, Marcelo Cicconet, Zoltan Maliga, Connor A. Jacobson, Donglai Wei , Sandro Santagata, Hanspeter Pfister, Peter K. Sorger",
-    "venue": "Communications Biology 2022",
-    "year": 2022,
-    "type": "AI",
-    "image": "/publication-images/2021_unmicst.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://www.nature.com/articles/s42003-022-04076-3"
       }
     ]
   },
@@ -982,56 +508,6 @@
       {
         "label": "Website (code/data)",
         "url": "https://medmnist.com/"
-      }
-    ]
-  },
-  {
-    "title": "Learning To Generate Realistic Noisy Images Via Pixel-Level Noise-Aware Adversarial Training",
-    "authors": "Yuanhao Cai, Xiaowan Hu, Haoqian Wang, Yulun Zhang, Hanspeter Pfister, Donglai Wei",
-    "venue": "NeurIPS 2021",
-    "year": 2021,
-    "type": "AI",
-    "image": "/publication-images/2021_neurips_noise.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2021_neurips_noise.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://github.com/caiyuanhao1998/PNGAN"
-      }
-    ]
-  },
-  {
-    "title": "Dynamic High-Pass Filtering And Multi-Spectral Attention For Image Super-Resolution",
-    "authors": "Salma Abdel Magid, Yulun Zhang, Donglai Wei , Won-Dong Jang, Zudi Lin, Yun Fu, Hanspeter Pfister",
-    "venue": "ICCV 2021",
-    "year": 2021,
-    "type": "AI",
-    "image": "/publication-images/2021_iccv_sr_freq.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2021_iccv_sr_freq.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://github.com/sabdelmagid/DFSA_ICCV21"
-      }
-    ]
-  },
-  {
-    "title": "Context Reasoning Attention Network For Image Super-Resolution",
-    "authors": "Yulun Zhang, Donglai Wei , Can Qin, Huan Wang, Hanspeter Pfister, Yun Fu",
-    "venue": "ICCV 2021",
-    "year": 2021,
-    "type": "AI",
-    "image": "/publication-images/2021_iccv_sr_context.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2021_iccv_sr_context.pdf"
       }
     ]
   },
@@ -1080,42 +556,6 @@
     ]
   },
   {
-    "title": "RibSeg Dataset And Strong Point Cloud Baselines For Rib Segmentation From CT Scans",
-    "authors": "Jiancheng Yang, Shixuan Gu, Bingbing Ni, Donglai Wei , Hanspeter Pfister",
-    "venue": "MICCAI 2021",
-    "year": 2021,
-    "type": "Data",
-    "image": "/publication-images/2021_miccai_ribseg.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2021_miccai_ribseg.pdf"
-      },
-      {
-        "label": "Website (code/data)",
-        "url": "https://github.com/M3DV/RibSeg"
-      }
-    ]
-  },
-  {
-    "title": "Developmental Stage Classification Of Embryos Using Two-Stream Neural Network With Linear-Chain Conditional Random Field",
-    "authors": "Stanislav Lukyanenko, Won-Dong Jang, Donglai Wei , Robbert Struyven, Yoon Kim, Brian Leahy, Helen Yang, Alexander Rush, Dalit Ben-Yosef, Daniel Needleman, Hanspeter Pfister",
-    "venue": "MICCAI 2021",
-    "year": 2021,
-    "type": "AI",
-    "image": "/publication-images/2021_miccai_lccrf.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://arxiv.org/abs/2107.06360"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://github.com/stlukyanenko/lc-crf-embryo-classification"
-      }
-    ]
-  },
-  {
     "title": "Consistent Recurrent Neural Networks For 3D Neuron Segmentation",
     "authors": "Felix Gonda, Donglai Wei , Hanspeter Pfister",
     "venue": "ISBI 2021",
@@ -1130,38 +570,6 @@
       {
         "label": "Code",
         "url": "https://github.com/fegonda/crnn"
-      }
-    ]
-  },
-  {
-    "title": "The Wood Image Analysis And Dataset (WIAD): Open-Access Visual Analysis Tools To Advance The Ecological Data Revolution",
-    "authors": "Tim Rademacher, Bijan Seyednasrollah, David Basler, Jian Cheng, Tessa Mandra, Elise Miller, Zudi Lin, David A Orwig, Neil Pederson, Hanspeter Pfister, Andrew D Richardson, Donglai Wei , Li Yao",
-    "venue": "Methods in Ecology and Evolution 2021",
-    "year": 2021,
-    "type": "AI",
-    "image": "/publication-images/2021_ecology_wiad.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://besjournals.onlinelibrary.wiley.com/doi/abs/10.1111/2041-210X.13717"
-      }
-    ]
-  },
-  {
-    "title": "Super-BPD: Super Boundary-To-Pixel Direction For Fast Image Segmentation",
-    "authors": "Jianqiang Wan, Yang Liu, Donglai Wei , Xiang Bai, Yongchao Xu",
-    "venue": "CVPR 2020",
-    "year": 2020,
-    "type": "AI",
-    "image": "/publication-images/2020_cvpr_super_bpd.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2020_cvpr_super_bpd.pdf"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/JianqiangWan/Super-BPD"
       }
     ]
   },
@@ -1228,74 +636,6 @@
     ]
   },
   {
-    "title": "Automated Measurement Of Key Morphological Features Of Human Embryos For IVF",
-    "authors": "Brian Leahy*, Won-Dong Jang*, Helen Yang*, Robbert Struyven, Donglai Wei , Zhe Sun, Kylie R. Lee, Charlotte Royston, Liz Cam, Yael Kalma, Foad Azem, Dalit Ben-Yosef, Hanspeter Pfister, Daniel Needleman",
-    "venue": "MICCAI 2020",
-    "year": 2020,
-    "type": "AI",
-    "image": "/publication-images/2020_miccai_ivf.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2020_miccai_ivf.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://wdjang.github.io/miccai2020-ivf.github.io/"
-      }
-    ]
-  },
-  {
-    "title": "Channel Embedding For Informative Protein Identification From Highly Multiplexed Images",
-    "authors": "Salma A. Magid, Won-Dong Jang, Denis Schapiro, Donglai Wei , James Tompkin, Peter Sorger, Hanspeter Pfister",
-    "venue": "MICCAI 2020",
-    "year": 2020,
-    "type": "AI",
-    "image": "/publication-images/2020_miccai_cycif.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2020_miccai_channel_interp.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://github.com/sabdelmagid/miccai2020-project-page"
-      }
-    ]
-  },
-  {
-    "title": "Pulse-Driven Robot: Motion Via Solitary Waves",
-    "authors": "Bolei Deng, Liyuan Chen, Donglai Wei , Vincent Tournat, Katia Bertoldi",
-    "venue": "Science Advances 2020",
-    "year": 2020,
-    "type": "AI",
-    "image": "/publication-images/2020_scienceAdv_robot.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2020_scienceAdv_robot.pdf"
-      }
-    ]
-  },
-  {
-    "title": "Video Enhancement With Task-Oriented Flow",
-    "authors": "Tianfan Xue, Baian Chen, Jiajun Wu, Donglai Wei , William T. Freeman",
-    "venue": "IJCV 2019",
-    "year": 2019,
-    "type": "AI",
-    "image": "/publication-images/2019_ijcv_toflow.jpg",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2019_ijcv_toflow.pdf"
-      },
-      {
-        "label": "Website",
-        "url": "http://toflow.csail.mit.edu"
-      }
-    ]
-  },
-  {
     "title": "Synapse-Aware Skeleton Generation For Neural Circuits",
     "authors": "Brian Matejek, Donglai Wei , Xueying Wang, Jinglin Zhao, Kálmán Palágyi, Hanspeter Pfister",
     "venue": "MICCAI 2019",
@@ -1336,28 +676,6 @@
     ]
   },
   {
-    "title": "Learning And Using The Arrow Of Time",
-    "authors": "Donglai Wei , Joseph Lim, Andrew Zisserman, Wlliam T. Freeman",
-    "venue": "CVPR 2018",
-    "year": 2018,
-    "type": "Discovery",
-    "image": "/publication-images/2018_cvpr_aot_v2.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2018_cvpr_aot.pdf"
-      },
-      {
-        "label": "Website (code/data)",
-        "url": "https://donglaiw.github.io/proj/learnAoT/index.html"
-      },
-      {
-        "label": "Extension",
-        "url": "https://donglaiw.github.io/paper/2018_cvpr_aot_extend.pdf"
-      }
-    ]
-  },
-  {
     "title": "Parallel Separable 3D Convolution For Video And Volumetric Data Understanding",
     "authors": "Felix Gonda, Donglai Wei , Toufiq Parag, Hanspeter Pfister",
     "venue": "BMVC 2018",
@@ -1390,168 +708,6 @@
       {
         "label": "Code",
         "url": "https://github.com/paragt/EMSynConn"
-      }
-    ]
-  },
-  {
-    "title": "Motion Microscopy For Visualizing And Quantifying Small Motions",
-    "authors": "Neal Wadhwa, Justin G. Chen, Jonathan B. Sellon, Donglai Wei , Michael Rubinstein, Roozbeh Ghaffari, Dennis M. Freeman, Oral Büyüköztürk, Pai Wang, Sijie Sun, Sung Hoon Kang, Katia Bertoldi, Fredo Durand, William T. Freeman",
-    "venue": "PNAS 2017",
-    "year": 2017,
-    "type": "AI",
-    "image": "/publication-images/2017_pnas_momag.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2017_pnas_momag.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://people.csail.mit.edu/nwadhwa/motion-microscope/"
-      }
-    ]
-  },
-  {
-    "title": "Mining Visual Evolution In 21 Years Of Web Design",
-    "authors": "Ali Jahanian, Philip Isola, Donglai Wei",
-    "venue": "CHI Extended Abstracts 2017",
-    "year": 2017,
-    "type": "AI",
-    "image": "/publication-images/2017_CHIw_web.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2017_chi-lbw_web.pdf"
-      }
-    ]
-  },
-  {
-    "title": "Deviation Magnification: Revealing Departures From Ideal Geometries",
-    "authors": "Neal Wadhwa, Tali Dekel, Donglai Wei , Fredo Durand, William T. Freeman",
-    "venue": "SIGGRAPH Asia 2015",
-    "year": 2015,
-    "type": "AI",
-    "image": "/publication-images/2015_siga_dmag.jpg",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2015_siga_dmag.pdf"
-      },
-      {
-        "label": "Website",
-        "url": "http://people.csail.mit.edu/nwadhwa/deviation-magnification/"
-      }
-    ]
-  },
-  {
-    "title": "Understanding Intra-Class Knowledge Inside CNN",
-    "authors": "Donglai Wei , Bolei Zhou, Antonio Torralba, William T. Freeman",
-    "venue": "arxiv 2015",
-    "year": 2015,
-    "type": "AI",
-    "image": "/publication-images/2015_arxiv_cnnVis.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2015_arxiv_cnnVis.pdf"
-      },
-      {
-        "label": "Website (code)",
-        "url": "https://donglaiw.github.io/proj/mneuron/index.html"
-      },
-      {
-        "label": "distill.pub",
-        "url": "https://distill.pub/2017/feature-visualization/"
-      }
-    ]
-  },
-  {
-    "title": "Seeing The Arrow Of Time",
-    "authors": "Lindsey Pickup, Zheng Pan, Donglai Wei , Yichang Shih, Changshui Zhang, Andrew Zisserman, Bernhard Schölkopf, William T. Freeman",
-    "venue": "CVPR 2014",
-    "year": 2014,
-    "type": "Discovery",
-    "image": "/publication-images/2014_cvpr_aot.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2014_cvpr_aot.pdf"
-      },
-      {
-        "label": "Website",
-        "url": "http://www.robots.ox.ac.uk/~vgg/research/arrow/"
-      }
-    ]
-  },
-  {
-    "title": "A Data-Driven Regularization Model For Stereo And Flow",
-    "authors": "Donglai Wei , Ce Liu, William T. Freeman",
-    "venue": "3DV 2014 [Oral]",
-    "year": 2014,
-    "type": "AI",
-    "image": "/publication-images/2014_3dv_dbsm.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2014_3dv_ddmrf.pdf"
-      },
-      {
-        "label": "Video",
-        "url": "https://donglaiw.github.io/demo/3dv2014.mp4"
-      }
-    ]
-  },
-  {
-    "title": "Video Representation Using Temporal Superpixels",
-    "authors": "Jason Chang, Donglai Wei , John Fisher III",
-    "venue": "CVPR 2013",
-    "year": 2013,
-    "type": "AI",
-    "image": "/publication-images/2013_cvpr_tsp.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2013_cvpr_tsp.pdf"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/donglaiw/TSP"
-      },
-      {
-        "label": "Video",
-        "url": "https://donglaiw.github.io/demo/CVPR2013.mp4"
-      }
-    ]
-  },
-  {
-    "title": "Learning Deformations With Parallel Transport",
-    "authors": "Donglai Wei , Dahua Lin, John Fisher III",
-    "venue": "ECCV 2012",
-    "year": 2012,
-    "type": "AI",
-    "image": "/publication-images/2012_eccv_pt.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2012_eccv_deform.pdf"
-      },
-      {
-        "label": "Video",
-        "url": "https://donglaiw.github.io/demo/ECCV2012.mp4"
-      }
-    ]
-  },
-  {
-    "title": "RNAG: A New Gibbs Sampler For Predicting RNA Secondary Structure For Unaligned Sequences",
-    "authors": "Donglai Wei , Lauren Alpert and Charles Lawrence",
-    "venue": "Bioinformatics 2011",
-    "year": 2011,
-    "type": "AI",
-    "image": "/publication-images/2011_bioinfo_rnag.png",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://donglaiw.github.io/paper/2011_bioinfo_rnag.pdf"
       }
     ]
   }

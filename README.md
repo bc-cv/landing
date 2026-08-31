@@ -4,7 +4,7 @@ A small, data-driven lab website with sections for research, the team, and publi
 
 ## Updating a paper
 
-All papers live in [`content/publications.json`](content/publications.json). To add one, copy an existing paper object, keep the surrounding commas valid, and edit these fields:
+Neuroscience-related papers live in [`content/publications.json`](content/publications.json). To add one, copy an existing paper object, keep the surrounding commas valid, and edit these fields:
 
 - `title`: paper title
 - `authors`: display-ready author list
@@ -13,16 +13,16 @@ All papers live in [`content/publications.json`](content/publications.json). To 
 - `type`: `Data`, `Models`, `Science`, or `Human–AI`
 - `links`: one or more labeled URLs
 
-The publications page groups papers by year automatically. No page code needs to change.
+The publications page groups papers by year automatically. No page code needs to change. Cross-domain work belongs here when it includes a neuroscience task or dataset; for example, MedMNIST is included because it contains SynapseMNIST.
 
-To refresh the full publication list from Donglai Wei's personal website checkout, run:
+The importer below extracts the full publication list from Donglai Wei's personal website. Curate its output to neuroscience-related work before replacing the lab's publication file.
 
 ```bash
 python3 scripts/import_publications.py \
-  --source /Users/weidf/Desktop/dw-os/coding/donglaiw.github.io/index.html \
-  --output content/publications.json \
-  --image-source /Users/weidf/Desktop/dw-os/coding/donglaiw.github.io/teaser \
-  --image-destination public/publication-images
+  /Users/weidf/Desktop/dw-os/coding/donglaiw.github.io/index.html \
+  content/publications.json \
+  /Users/weidf/Desktop/dw-os/coding/donglaiw.github.io/teaser \
+  public/publication-images
 ```
 
 ## Updating the team
