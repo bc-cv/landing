@@ -1,32 +1,37 @@
 [
   {
     "name": "Donglai Wei",
-    "role": "Principal investigator",
-    "bio": "Associate Professor of Computer Science. Evaluation and analysis for trustworthy 3D brain microscopy.",
+    "role": "Principal Investigator · Associate Professor",
+    "bio": "Donglai Wei is an Associate Professor of Computer Science at Boston College. His group develops benchmarks, reconstruction models, and human–AI verification methods for trustworthy analysis of 3D brain microscopy.",
+    "image": "/team/donglai.png",
     "url": "https://donglaiw.github.io/"
   },
   {
     "name": "Peng Liu",
-    "role": "Postdoctoral research fellow",
+    "role": "Postdoctoral Research Fellow",
     "bio": "Computer vision, deep learning, and biomedical image analysis.",
+    "image": "/team/peng.jpg",
     "url": "https://pliu-ai.github.io/"
   },
   {
     "name": "Adam Gohain",
-    "role": "Undergraduate researcher",
-    "bio": "Machine learning and visualization for biomedical applications, especially connectomics.",
+    "role": "Undergraduate Researcher",
+    "bio": "Machine learning and visualization for biomedical applications.",
+    "image": "/team/adam.jpeg",
     "url": "https://akgohain.github.io/gohaina-website/"
   },
   {
     "name": "Mingyang Wei",
     "role": "Researcher",
     "bio": "Trustworthy AI for scientific applications.",
+    "image": "/team/mingyang.jpeg",
     "url": "https://myweiii.github.io/"
   },
   {
     "name": "Junjie Wang",
     "role": "Researcher",
     "bio": "3D vision and generative models.",
+    "image": "/team/junjie.jpg",
     "url": "https://scholar.google.com/citations?view_op=list_works&hl=zh-CN&user=9Nw_mKAAAAAJ"
   }
 ]

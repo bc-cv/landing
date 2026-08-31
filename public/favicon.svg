@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#f5f2ea"/>
-  <path d="M12 19h40M12 45h40" stroke="#6f263d" stroke-width="2"/>
-  <text x="32" y="39" fill="#20201d" font-family="Georgia,serif" font-size="21" text-anchor="middle">CBC</text>
+  <rect width="64" height="64" rx="12" fill="#f5f6f8"/>
+  <g fill="none" stroke="#8a1538" stroke-width="3">
+    <path d="M18 19l27 11-20 17m-7-28l7 28m20-17L25 47"/>
+  </g>
+  <g fill="#8a1538">
+    <circle cx="18" cy="19" r="5"/>
+    <circle cx="45" cy="30" r="5"/>
+    <circle cx="25" cy="47" r="5"/>
+  </g>
 </svg>

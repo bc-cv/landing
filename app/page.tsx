@@ -2,12 +2,15 @@ import publications from '@/content/publications.json';
 import site from '@/content/site.json';
 import team from '@/content/team.json';
 
-const primaryLink = (paper: (typeof publications)[number]) => paper.links[0];
+const principalInvestigator = team[0];
+const members = team.slice(1);
+const years = [...new Set(publications.map((paper) => paper.year))].sort((a, b) => b - a);
+
+function paperUrl(paper: (typeof publications)[number]) {
+  return paper.links.find((link) => link.label.toLowerCase() === 'paper')?.url ?? paper.links[0]?.url;
+}
 
 export default function Home() {
-  const principalInvestigator = team.find((person) => person.role === 'Principal investigator');
-  const members = team.filter((person) => person.role !== 'Principal investigator');
-
   return (
     <>
       <header className="hero">
@@ -20,9 +23,8 @@ export default function Home() {
       <nav className="main-nav" aria-label="Primary navigation">
         <div className="page-width nav-links">
           <a href="#research">Research</a>
-          <a href="#publications">Publications</a>
           <a href="#team">Team</a>
-          <a href="#contact">Contact</a>
+          <a href="#publications">Publications</a>
         </div>
       </nav>
 
@@ -30,104 +32,104 @@ export default function Home() {
         <section className="welcome" aria-labelledby="welcome-title">
           <h2 id="welcome-title">{site.headline}</h2>
           <p>{site.description}</p>
-          <p>{site.statement}</p>
         </section>
 
         <section id="research" aria-labelledby="research-title">
-          <h2 id="research-title">Our Research</h2>
+          <h2 id="research-title">Research</h2>
           <div className="research-grid">
-            <article className="content-card">
+            <article className="research-item">
               <h3>Benchmarks and data</h3>
               <p>
-                We create carefully annotated datasets and evaluation standards for neurons,
-                synapses, organelles, nuclei, and blood vessels in volume electron microscopy.
+                Carefully annotated datasets and evaluation standards for neurons, synapses,
+                organelles, nuclei, and blood vessels in volume electron microscopy.
               </p>
             </article>
-            <article className="content-card">
+            <article className="research-item">
               <h3>Reconstruction models</h3>
               <p>
-                We develop open tools for segmentation and reconstruction, with an emphasis on
-                methods that can be tested, compared, and reused by other groups.
+                Open methods for segmentation and reconstruction that can be tested, compared,
+                and reused across imaging projects.
               </p>
             </article>
-            <article className="content-card">
+            <article className="research-item">
               <h3>Verification and discovery</h3>
               <p>
-                We study human–AI proofreading and use verified reconstructions to support
-                scientific discovery across brains, species, and imaging platforms.
+                Human–AI proofreading and verified reconstructions that support neuroscience
+                across brains, species, and imaging platforms.
               </p>
             </article>
           </div>
         </section>
 
-        <section id="publications" aria-labelledby="publications-title">
-          <h2 id="publications-title">Highlighted Publications</h2>
-          <div className="content-card">
-            <ul className="publication-list">
-              {publications.map((paper) => (
-                <li key={paper.title}>
-                  <a href={primaryLink(paper).url} target="_blank" rel="noreferrer">
-                    {paper.title}
-                  </a>{' '}
-                  <em>({paper.venue}, {paper.year})</em>
-                  {paper.links.length > 1 && (
-                    <span className="secondary-links">
-                      {' · '}
-                      {paper.links.slice(1).map((link, index) => (
-                        <span key={link.label}>
-                          {index > 0 && ' · '}
-                          <a href={link.url} target="_blank" rel="noreferrer">{link.label}</a>
-                        </span>
-                      ))}
-                    </span>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
-        <section id="team" aria-labelledby="team-title">
-          <h2 id="team-title">Our Team</h2>
-          <div className="content-card team-card">
-            {principalInvestigator && (
-              <div className="team-group">
-                <h3>Principal Investigator</h3>
-                <p>
-                  <a href={principalInvestigator.url} target="_blank" rel="noreferrer">
-                    {principalInvestigator.name}
-                  </a>
-                </p>
-                <p className="muted">Associate Professor of Computer Science, Boston College</p>
-              </div>
-            )}
-            <div className="team-group">
-              <h3>Lab Members</h3>
-              <ul className="team-list">
-                {members.map((person) => (
-                  <li key={person.name}>
-                    <a href={person.url} target="_blank" rel="noreferrer">{person.name}</a>
-                    <span> — {person.role}</span>
-                  </li>
-                ))}
-              </ul>
+        <section id="team" className="team-section" aria-labelledby="team-title">
+          <h2 id="team-title" className="ruled-heading"><span>Principal Investigator</span></h2>
+          <div className="pi-profile">
+            <a href={principalInvestigator.url} target="_blank" rel="noreferrer" className="pi-photo-link">
+              <img src={principalInvestigator.image} alt={`Portrait of ${principalInvestigator.name}`} />
+            </a>
+            <div className="pi-summary">
+              <h3><a href={principalInvestigator.url} target="_blank" rel="noreferrer">{principalInvestigator.name}</a></h3>
+              <p className="role">{principalInvestigator.role}</p>
+              <p>{principalInvestigator.bio}</p>
             </div>
           </div>
+
+          <h2 className="ruled-heading members-heading"><span>Members</span></h2>
+          <div className="people-grid">
+            {members.map((person) => (
+              <article className="person" key={person.name}>
+                <a href={person.url} target="_blank" rel="noreferrer" className="person-photo-link">
+                  <img src={person.image} alt={`Portrait of ${person.name}`} loading="lazy" />
+                </a>
+                <h3><a href={person.url} target="_blank" rel="noreferrer">{person.name}</a></h3>
+                <p className="role">{person.role}</p>
+              </article>
+            ))}
+          </div>
         </section>
 
-        <section id="contact" aria-labelledby="contact-title">
-          <h2 id="contact-title">Contact</h2>
-          <div className="content-card contact-card">
-            <p><strong>Donglai Wei</strong></p>
-            <p>Department of Computer Science, Boston College</p>
-            <p>245 Beacon Street, Chestnut Hill, MA</p>
-            <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
-          </div>
+        <section id="publications" className="publications-section" aria-labelledby="publications-title">
+          <h2 id="publications-title" className="ruled-heading"><span>Publications</span></h2>
+          <p className="publication-note">AI · Data and benchmarks · Neuroscience · Scientific discovery</p>
+          {years.map((year) => (
+            <div className="publication-year" key={year}>
+              <h3>{year}</h3>
+              <div className="publication-list">
+                {publications.filter((paper) => paper.year === year).map((paper) => {
+                  const primaryUrl = paperUrl(paper);
+                  return (
+                    <article className="publication" key={`${paper.year}-${paper.title}`}>
+                      <div className="publication-image">
+                        <img src={paper.image} alt="" loading="lazy" />
+                      </div>
+                      <div className="publication-details">
+                        <span className={`publication-type type-${paper.type.toLowerCase()}`}>{paper.type}</span>
+                        <h4>
+                          {primaryUrl ? (
+                            <a href={primaryUrl} target="_blank" rel="noreferrer">{paper.title}</a>
+                          ) : paper.title}
+                        </h4>
+                        <p className="authors">{paper.authors}</p>
+                        <p className="venue"><em>{paper.venue}</em></p>
+                        <div className="publication-links">
+                          {paper.links.map((link) => (
+                            <a href={link.url} key={`${link.label}-${link.url}`} target="_blank" rel="noreferrer">
+                              {link.label}
+                            </a>
+                          ))}
+                        </div>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
         </section>
       </main>
 
       <footer>
-        <div className="page-width">© {new Date().getFullYear()} CBC · Boston College</div>
+        <div className="page-width">© {new Date().getFullYear()} {site.name}</div>
       </footer>
     </>
   );
