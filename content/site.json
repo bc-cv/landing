@@ -1,0 +1,8 @@
+{
+  "name": "CBC",
+  "affiliation": "Connectomics Group at Boston College",
+  "headline": "Connectomics at Boston College",
+  "description": "We build the evaluation engine for 3D brain microscopy image analysis—the benchmarks, verification, and human–AI feedback that make reconstruction trustworthy, reproducible, and deployable at scale.",
+  "statement": "Data and models stay separate. Benchmarks remain inspectable and easy to update; methods can improve without changing the evidence used to evaluate them.",
+  "email": "donglai.wei@bc.edu"
+}

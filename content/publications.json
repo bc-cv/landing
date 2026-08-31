@@ -1,0 +1,81 @@
+[
+  {
+    "title": "Scalable and multiplexed recorders of gene regulation dynamics across weeks",
+    "authors": "Lirong Zheng, Dongqing Shi, Yixiao Yan, et al., Donglai Wei, Pietro Liò, and Changyang Linghu",
+    "venue": "Nature",
+    "year": 2026,
+    "type": "Science",
+    "links": [
+      { "label": "Paper", "url": "https://www.nature.com/articles/s41586-026-10156-9" },
+      { "label": "Code", "url": "https://github.com/PytorchConnectomics/fiberpipeline" }
+    ]
+  },
+  {
+    "title": "MitoEM 2.0: A benchmark for challenging 3D mitochondria instance segmentation from EM images",
+    "authors": "Peng Liu, Boyu Shen, Liyuan Liu, Qiong Wang, Shulin Zhang, et al., and Donglai Wei",
+    "venue": "Scientific Data",
+    "year": 2026,
+    "type": "Data",
+    "links": [
+      { "label": "Paper", "url": "https://www.biorxiv.org/content/10.1101/2025.11.12.687478v2" },
+      { "label": "Code", "url": "https://github.com/luckieucas/MitoEM2.0" },
+      { "label": "Dataset", "url": "https://zenodo.org/records/17635006" }
+    ]
+  },
+  {
+    "title": "VesiclePy: A machine learning vesicle analysis toolbox for volume electron microscopy",
+    "authors": "Jason Adhinarta, Yutian Fan, Adam Gohain, Michael Lin, et al., Rafael Yuste, and Donglai Wei",
+    "venue": "PLOS Computational Biology",
+    "year": 2026,
+    "type": "Models",
+    "links": [
+      { "label": "Paper", "url": "https://www.biorxiv.org/content/10.1101/2025.09.08.674799v1" },
+      { "label": "Code", "url": "https://github.com/PytorchConnectomics/VesiclePy" },
+      { "label": "Data", "url": "https://zenodo.org/records/16644944" }
+    ]
+  },
+  {
+    "title": "Ultrastructural reconstruction of the endodermal nerve net of Hydra vulgaris",
+    "authors": "Shulin Zhang, Netanel Ofer, Wataru Yamomoto, et al., Adam Gohain, Donglai Wei, Jeff Lichtman, and Rafael Yuste",
+    "venue": "Current Biology",
+    "year": 2025,
+    "type": "Science",
+    "links": [
+      { "label": "Paper", "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(25)01309-0" }
+    ]
+  },
+  {
+    "title": "SynAnno: Interactive guided proofreading of synaptic annotations",
+    "authors": "Leander Lauenburg, Jakob Troidl, Adam Gohain, Zudi Lin, Hanspeter Pfister, and Donglai Wei",
+    "venue": "IEEE VIS",
+    "year": 2025,
+    "type": "Human–AI",
+    "links": [
+      { "label": "Paper", "url": "https://www.biorxiv.org/content/10.1101/2025.08.09.669342v1.pdf" },
+      { "label": "Code", "url": "https://github.com/PytorchConnectomics/SynAnno" }
+    ]
+  },
+  {
+    "title": "BiaPy: Accessible deep learning on bioimages",
+    "authors": "Daniel Franco-Barranco, Jesús Andrés-San Román, Ivan Hidalgo-Cenalmor, et al., Donglai Wei, Arrate Muñoz-Barrutia, and Ignacio Arganda-Carreras",
+    "venue": "Nature Methods",
+    "year": 2025,
+    "type": "Models",
+    "links": [
+      { "label": "Paper", "url": "https://www.nature.com/articles/s41592-025-02699-y" },
+      { "label": "Website", "url": "https://biapyx.github.io/" }
+    ]
+  },
+  {
+    "title": "Frenet–Serret frame-based decomposition for part segmentation of 3D curvilinear structures",
+    "authors": "Leslie Gu, Jason Ken Adhinarta, Mikhail Bessmeltsev, et al., Hanspeter Pfister, and Donglai Wei",
+    "venue": "IEEE TMI",
+    "year": 2025,
+    "type": "Data",
+    "links": [
+      { "label": "Paper", "url": "https://arxiv.org/abs/2404.14435" },
+      { "label": "Code", "url": "https://github.com/VCG/FFD4DenSpineEM" },
+      { "label": "Dataset", "url": "https://huggingface.co/datasets/pytc/DenSpineEM" }
+    ]
+  }
+]
