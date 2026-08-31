@@ -1,5 +1,5 @@
 {
-  "name": "AI4Neuroscience Lab at Boston College",
+  "name": "AI4Neuroscience lab at Boston College",
   "affiliation": "Department of Computer Science · Boston College",
   "headline": "AI for understanding the brain",
   "description": "We build the evaluation engine for 3D brain microscopy image analysis—the benchmarks, verification, and human–AI feedback that make reconstruction trustworthy, reproducible, and deployable at scale.",
