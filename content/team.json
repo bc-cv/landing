@@ -14,24 +14,24 @@
     "url": "https://pliu-ai.github.io/"
   },
   {
-    "name": "Adam Gohain",
-    "role": "Undergraduate Researcher",
-    "bio": "Machine learning and visualization for biomedical applications.",
-    "image": "/team/adam.jpeg",
-    "url": "https://akgohain.github.io/gohaina-website/"
-  },
-  {
     "name": "Mingyang Wei",
-    "role": "Researcher",
+    "role": "PhD Student",
     "bio": "Trustworthy AI for scientific applications.",
     "image": "/team/mingyang.jpeg",
     "url": "https://myweiii.github.io/"
   },
   {
     "name": "Junjie Wang",
-    "role": "Researcher",
+    "role": "PhD Student",
     "bio": "3D vision and generative models.",
     "image": "/team/junjie.jpg",
     "url": "https://scholar.google.com/citations?view_op=list_works&hl=zh-CN&user=9Nw_mKAAAAAJ"
+  },
+  {
+    "name": "Adam Gohain",
+    "role": "Undergraduate Researcher",
+    "bio": "Machine learning and visualization for biomedical applications.",
+    "image": "/team/adam.jpeg",
+    "url": "https://akgohain.github.io/gohaina-website/"
   }
 ]
