@@ -4,14 +4,14 @@ import './globals.css';
 export const metadata: Metadata = {
   metadataBase: new URL('https://cbc-connectomics.donglai-wei-3436.chatgpt.site'),
   title: {
-    default: 'AI4Neuroscience lab at Boston College',
-    template: '%s — AI4Neuroscience lab at Boston College',
+    default: 'AI4Neuroscience group',
+    template: '%s — AI4Neuroscience group',
   },
   description:
-    'AI4Neuroscience lab at Boston College develops data, models, and evaluation tools for trustworthy 3D brain microscopy.',
+    'AI4Neuroscience group develops data, models, and evaluation tools for trustworthy 3D brain microscopy at Boston College.',
   icons: { icon: '/favicon.svg' },
   openGraph: {
-    title: 'AI4Neuroscience lab at Boston College',
+    title: 'AI4Neuroscience group',
     description: 'Data, models, and evaluation for trustworthy 3D brain microscopy.',
     type: 'website',
     images: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI4Neuroscience lab at Boston College',
+    title: 'AI4Neuroscience group',
     description: 'Data, models, and evaluation for trustworthy 3D brain microscopy.',
     images: ['/hero-connectome.jpg'],
   },

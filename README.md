@@ -1,4 +1,4 @@
-# AI4Neuroscience lab at Boston College
+# AI4Neuroscience group
 
 A small, data-driven lab website with sections for research, the team, and publications.
 
@@ -40,4 +40,4 @@ Then open `http://localhost:3000`.
 
 ## Design reference
 
-The content separation is inspired by the MIT-licensed [Minimal Academic Website Template](https://github.com/yuhui-zh15/Minimal-Academic-Website), which also keeps publications in a standalone JSON file. The team layout takes cues from the [Harvard Visual Computing Group](https://vcg.seas.harvard.edu/people). This implementation was built specifically for the AI4Neuroscience lab at Boston College.
+The content separation is inspired by the MIT-licensed [Minimal Academic Website Template](https://github.com/yuhui-zh15/Minimal-Academic-Website), which also keeps publications in a standalone JSON file. The team layout takes cues from the [Harvard Visual Computing Group](https://vcg.seas.harvard.edu/people). This implementation was built specifically for the AI4Neuroscience group at Boston College.
