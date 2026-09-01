@@ -44,7 +44,7 @@ def parse_publications(source: Path, image_source: Path, image_destination: Path
     current_year: int | None = None
     image_destination.mkdir(parents=True, exist_ok=True)
 
-    type_map = {"sci": "Science", "data": "Data", "cas": "Discovery"}
+    type_map = {"sci": "Neuroscience", "data": "Data", "cas": "Discovery"}
 
     for row in rows:
         year_heading = re.search(r"<i>\s*(20\d{2})\s*</i>", row, re.I)
