@@ -46,9 +46,10 @@ a:focus-visible { color: #173e78; text-decoration-color: currentColor; }
   min-height: 310px;
   display: flex;
   align-items: center;
-  background:
-    linear-gradient(90deg, rgb(6 8 13 / 90%) 0%, rgb(6 8 13 / 55%) 52%, rgb(6 8 13 / 14%) 100%),
-    url('/hero-connectome.jpg') center 50% / cover no-repeat;
+  background-color: #06080d;
+  background-position: center 50%;
+  background-size: cover;
+  background-repeat: no-repeat;
   color: white;
 }
 

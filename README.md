@@ -38,6 +38,13 @@ npm run dev
 
 Then open `http://localhost:3000`.
 
+## GitHub Pages
+
+Pushes to `main` automatically build and deploy the static site to
+[`https://bc-cv.github.io/landing/`](https://bc-cv.github.io/landing/) through
+the GitHub Pages workflow. In the repository's Pages settings, keep the source
+set to **GitHub Actions**.
+
 ## Design reference
 
 The content separation is inspired by the MIT-licensed [Minimal Academic Website Template](https://github.com/yuhui-zh15/Minimal-Academic-Website), which also keeps publications in a standalone JSON file. The team layout takes cues from the [Harvard Visual Computing Group](https://vcg.seas.harvard.edu/people). This implementation was built specifically for the AI4Neuroscience group at Boston College.

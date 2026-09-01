@@ -2,6 +2,12 @@ import publications from '@/content/publications.json';
 import site from '@/content/site.json';
 import team from '@/content/team.json';
 
+const assetBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+
+function assetUrl(path: string) {
+  return `${assetBasePath}${path}`;
+}
+
 const principalInvestigator = team[0];
 const members = team.slice(1);
 const years = [...new Set(publications.map((paper) => paper.year))].sort((a, b) => b - a);
@@ -13,7 +19,12 @@ function paperUrl(paper: (typeof publications)[number]) {
 export default function Home() {
   return (
     <>
-      <header className="hero">
+      <header
+        className="hero"
+        style={{
+          backgroundImage: `linear-gradient(90deg, rgb(6 8 13 / 90%) 0%, rgb(6 8 13 / 55%) 52%, rgb(6 8 13 / 14%) 100%), url('${assetUrl('/hero-connectome.jpg')}')`,
+        }}
+      >
         <div className="hero-content page-width">
           <h1>{site.name}</h1>
           <p>{site.affiliation}</p>
@@ -65,7 +76,7 @@ export default function Home() {
           <h2 id="team-title" className="ruled-heading"><span>Principal Investigator</span></h2>
           <div className="pi-profile">
             <a href={principalInvestigator.url} target="_blank" rel="noreferrer" className="pi-photo-link">
-              <img src={principalInvestigator.image} alt={`Portrait of ${principalInvestigator.name}`} />
+              <img src={assetUrl(principalInvestigator.image)} alt={`Portrait of ${principalInvestigator.name}`} />
             </a>
             <div className="pi-summary">
               <h3><a href={principalInvestigator.url} target="_blank" rel="noreferrer">{principalInvestigator.name}</a></h3>
@@ -79,7 +90,7 @@ export default function Home() {
             {members.map((person) => (
               <article className="person" key={person.name}>
                 <a href={person.url} target="_blank" rel="noreferrer" className="person-photo-link">
-                  <img src={person.image} alt={`Portrait of ${person.name}`} loading="lazy" />
+                  <img src={assetUrl(person.image)} alt={`Portrait of ${person.name}`} loading="lazy" />
                 </a>
                 <h3><a href={person.url} target="_blank" rel="noreferrer">{person.name}</a></h3>
                 <p className="role">{person.role}</p>
@@ -100,7 +111,7 @@ export default function Home() {
                   return (
                     <article className="publication" key={`${paper.year}-${paper.title}`}>
                       <div className="publication-image">
-                        <img src={paper.image} alt="" loading="lazy" />
+                        <img src={assetUrl(paper.image)} alt="" loading="lazy" />
                       </div>
                       <div className="publication-details">
                         <span className={`publication-type type-${paper.type.toLowerCase()}`}>{paper.type}</span>
