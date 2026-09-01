@@ -10,7 +10,7 @@ Neuroscience-related papers live in [`content/publications.json`](content/public
 - `authors`: display-ready author list
 - `venue`: journal or conference
 - `year`: four-digit year, without quotes
-- `type`: `Data`, `Models`, `Neuroscience`, or `Human–AI`
+- `type`: `Data`, `Modeling`, `Discovery`, or `Neuroscience`
 - `links`: one or more labeled URLs
 
 The publications page groups papers by year automatically. No page code needs to change. Cross-domain work belongs here when it includes a neuroscience task or dataset; for example, MedMNIST is included because it contains SynapseMNIST.

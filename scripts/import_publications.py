@@ -84,7 +84,7 @@ def parse_publications(source: Path, image_source: Path, image_destination: Path
         year = int(year_match.group(1)) if year_match else current_year
 
         topic_match = re.search(r"topic_(sci|data|cas)", row, re.I)
-        paper_type = type_map.get(topic_match.group(1).lower(), "AI") if topic_match else "AI"
+        paper_type = type_map.get(topic_match.group(1).lower(), "Modeling") if topic_match else "Modeling"
 
         image_match = re.search(r"<img\b[^>]*src\s*=\s*([\"'])(.*?)\1", row, re.I | re.S)
         public_image = ""

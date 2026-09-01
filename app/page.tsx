@@ -90,7 +90,7 @@ export default function Home() {
 
         <section id="publications" className="publications-section" aria-labelledby="publications-title">
           <h2 id="publications-title" className="ruled-heading"><span>Publications</span></h2>
-          <p className="publication-note">AI · Data and benchmarks · Neuroscience · Scientific discovery</p>
+          <p className="publication-note">AI [data + modeling + discovery] and neuroscience</p>
           {years.map((year) => (
             <div className="publication-year" key={year}>
               <h3>{year}</h3>

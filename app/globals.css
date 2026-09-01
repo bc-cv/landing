@@ -9,6 +9,7 @@
   --link: #315f9f;
   --accent: #8a1538;
   --data: #e3f1f8;
+  --modeling: #eceef1;
   --neuroscience: #f5f1cb;
   --discovery: #e3efe2;
 }
@@ -245,6 +246,7 @@ section > h2,
 }
 
 .type-data { background: var(--data); color: #315d70; }
+.type-modeling { background: var(--modeling); color: #555d69; }
 .type-neuroscience { background: var(--neuroscience); color: #645f29; }
 .type-discovery { background: var(--discovery); color: #3b643e; }
 

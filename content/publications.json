@@ -72,7 +72,7 @@
     "authors": "Jason Adhinarta, Yutian Fan, Adam Gohain, Michael Lin, Paige Nurkin, Richard Ren, Micaela Roth, Shulin Zhang, Ayal Yakobe, Rafael Yuste, Donglai Wei",
     "venue": "PLOS Computational Biology 2026",
     "year": 2026,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2025_biorxiv_vesiclepy.png",
     "links": [
       {
@@ -140,7 +140,7 @@
     "authors": "Leslie Gu, Jason Ken Adhinarta, Mikhail Bessmeltsev, Jiancheng Yang, Jessica Zhang, Wenjie Yin, Daniel Berger, Jeff Lichtman, Hanspeter Pfister, Donglai Wei",
     "venue": "TMI 2025",
     "year": 2025,
-    "type": "Data",
+    "type": "Modeling",
     "image": "/publication-images/2025_tmi_ffd.jpeg",
     "links": [
       {
@@ -162,7 +162,7 @@
     "authors": "Jia Wan, Wanhua Li, Jason Ken Adhinarta, Atmadeep Banerjee, Evelina Sjostedt, Jingpeng Wu, Jeff Lichtman, Hanspeter Pfister, Donglai Wei",
     "venue": "JBHI 2025",
     "year": 2025,
-    "type": "Data",
+    "type": "Modeling",
     "image": "/publication-images/2025_jbhi_trisam.png",
     "links": [
       {
@@ -188,7 +188,7 @@
     "authors": "Leander Lauenburg, Jakob Troidl, Adam Gohain, Zudi Lin, Hanspeter Pfister, Donglai Wei",
     "venue": "VIS 2025",
     "year": 2025,
-    "type": "AI",
+    "type": "Data",
     "image": "/publication-images/2025_vis_synanno.png",
     "links": [
       {
@@ -312,7 +312,7 @@
     "authors": "Hongyu Ge, Jiahao Shi, Shuohong Wang, Donglai Wei , Jiancheng Yang, Ao Cheng, Richard Schalek, Jun Guo, Jeff Lichtman, Lirong Wang, Ruobing Zhang",
     "venue": "Computers in Biology and Medicine 2024",
     "year": 2024,
-    "type": "Data",
+    "type": "Modeling",
     "image": "/publication-images/2024_cbm_mosaic.png",
     "links": [
       {
@@ -412,7 +412,7 @@
     "authors": "Yulun Zhang, Donglai Wei , Richard Schalek, Yuelong Wu, Stephen Turney, Jeff Lichtman, Hanspeter Pfister, Yun Fu",
     "venue": "ISBI 2023",
     "year": 2023,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2023_isbi_gran.png",
     "links": [
       {
@@ -426,7 +426,7 @@
     "authors": "Leander Lauenburg, Zudi Lin, Ruihan Zhang, Márcia dos Santos, Siyu Huang, Ignacio Arganda-Carreras, Edward Boyden, Hanspeter Pfister, Donglai Wei",
     "venue": "JBHI 2023",
     "year": 2023,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2023_jbhi_cysGAN.png",
     "links": [
       {
@@ -448,7 +448,7 @@
     "authors": "Richard Schalek, Nandan Parikh, Yuelong Wu, Jeff Lichtman, Yulun Zhang, Donglai Wei",
     "venue": "Microscopy and Microanalysis 2023",
     "year": 2023,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2023_mm_deblur.png",
     "links": [
       {
@@ -462,7 +462,7 @@
     "authors": "Brian Matejek, Tim Franzmeyer, Donglai Wei , Xueying Wang, Jinglin Zhao, Kálmán Palágyi, Jeff W. Lichtman, Hanspeter Pfister",
     "venue": "TMI 2022",
     "year": 2022,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2022_tmi_skel.png",
     "links": [
       {
@@ -480,7 +480,7 @@
     "authors": "Brian Matejek, Donglai Wei , Tianyi Chen, Charalampos Tsourakakis, Michael Mitzenmacher, Hanspeter Pfister",
     "venue": "Scientific Reports 2022",
     "year": 2022,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2022_sr_motif.png",
     "links": [
       {
@@ -560,7 +560,7 @@
     "authors": "Felix Gonda, Donglai Wei , Hanspeter Pfister",
     "venue": "ISBI 2021",
     "year": 2021,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2021_isbi_stc.png",
     "links": [
       {
@@ -578,7 +578,7 @@
     "authors": "Abhimanyu Talwar, Zudi Lin, Donglai Wei , Yuesong Wu, Bowen Zheng, Jinglin Zhao, Won-Don Jang, Xueying Wang, Jeff Lichtman, Hanspeter Pfister",
     "venue": "CVPR 2020 Workshop: Computer Vision for Microscopy Image Analysis",
     "year": 2020,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2020_cvprw_nomen.png",
     "links": [
       {
@@ -596,7 +596,7 @@
     "authors": "Zudi Lin, Donglai Wei , Won-Dong Jang, Siyan Zhou, Xupeng Chen, Xueying Wang, Richard L. Schalek, Daniel R. Berger, Brian Matejek, Lee D. Kamentsky, Adi Peleg, Daniel Haehn, Thouis R. Jones, Toufiq Parag, Jeff Lichtman, Hanspeter Pfister",
     "venue": "ECCV 2020",
     "year": 2020,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2020_eccv_active.png",
     "links": [
       {
@@ -640,7 +640,7 @@
     "authors": "Brian Matejek, Donglai Wei , Xueying Wang, Jinglin Zhao, Kálmán Palágyi, Hanspeter Pfister",
     "venue": "MICCAI 2019",
     "year": 2019,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2019_miccai_skel.png",
     "links": [
       {
@@ -662,7 +662,7 @@
     "authors": "Brian Matejek, Daniel Haehn, Haidong Zhu, Donglai Wei , Toufiq Parag, Hanspeter Pfister",
     "venue": "CVPR 2019",
     "year": 2019,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2019_cvpr_skel.png",
     "links": [
       {
@@ -680,7 +680,7 @@
     "authors": "Felix Gonda, Donglai Wei , Toufiq Parag, Hanspeter Pfister",
     "venue": "BMVC 2018",
     "year": 2018,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2018_bmvc_psc3d.png",
     "links": [
       {
@@ -698,7 +698,7 @@
     "authors": "Toufiq Parag, Daniel Berger, Lee Kamentsky, Benedikt Staffler, Donglai Wei , Moritz Helmstaedter, Jeff W. Lichtman, Hanspeter Pfister",
     "venue": "ECCV 2018 Workshop: Bioimage Computing",
     "year": 2018,
-    "type": "AI",
+    "type": "Modeling",
     "image": "/publication-images/2018_eccvw_syn.png",
     "links": [
       {
